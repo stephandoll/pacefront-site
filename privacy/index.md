@@ -1,6 +1,6 @@
 # PaceFront privacy policy
 
-**Effective date:** December 26, 2026
+**Effective date:** December 28, 2026
 
 PaceFront is a weather and route-forecast app for cyclists and hikers. It has no accounts, no ads and no analytics.
 This policy explains what leaves your phone, where it goes and why, and what stays on your phone. Items marked
@@ -12,8 +12,9 @@ This policy explains what leaves your phone, where it goes and why, and what sta
 - Your places, routes, trips and plans stay on your phone. PaceFront has no cloud backup.
 - To get forecasts and maps, PaceFront sends the locations you ask about to weather and map services. Like any web
   service, they also see your phone's IP address.
-- PaceFront's own small server, the helper, receives only rounded locations, never your route files or names. In
-  compare mode *(planned)*, those include points along a route, rounded to about 1 km.
+- PaceFront's own small server, the helper, receives your access code, if you enter one, and otherwise only rounded
+  locations *(planned)*, never your route files or names. In compare mode *(planned)*, those include points along a
+  route, rounded to about 1 km.
 - Nothing is sold, and nothing is shared for advertising.
 
 ## What leaves your phone
@@ -22,7 +23,8 @@ This policy explains what leaves your phone, where it goes and why, and what sta
 |---|---|---|---|
 | The locations you ask about (your current location, saved places, points along your routes or their area) and your IP address | Weather and map services: the National Weather Service, Open-Meteo, NOAA, USGS, BLM and USFS map services, NASA GIBS, the Iowa Environmental Mesonet and OpenFreeMap; the USDA NRCS snow-survey service and Esri's ArcGIS Online, which hosts the USGS protected-areas data *(planned)* | Forecasts, observations, map layers and map tiles, also for offline downloads *(planned)* | In the services' own logs, under their policies; PaceFront doesn't control them |
 | Place names you search for | Open-Meteo | Finding places | Under Open-Meteo's policy |
-| Locations rounded to about 0.1° (roughly 10 km), state or map-tile keys, and a random install token *(planned)* | The PaceFront helper, which runs on Cloudflare | Air quality *(planned)* and prepared data files | The helper logs no coordinates |
+| Your access code, if you enter one | The PaceFront helper, which runs on Cloudflare | Fetching the list of map layers, once a day and when you enter the code | The helper keeps only the code's SHA-256, a fingerprint that the code can't be read from, until the code is revoked. It logs no codes |
+| Locations rounded to about 0.1° (roughly 10 km), state or map-tile keys, and a random install token *(planned)* | The PaceFront helper | Air quality and prepared data files *(planned)* | The helper logs no coordinates |
 | Codes of the national parks your route crosses *(planned)* | The helper, then the National Park Service | Park alerts and closures | Not logged with your route |
 | Locations rounded to about 0.01° (roughly 1 km), points along a route included, and an elevation band, only in compare mode *(planned)* | The helper, then MET Norway, which sees the helper, not your phone | Comparing forecast models | Never logged by the helper; cached answers hold no identifiers |
 | Address text you type in search *(planned)* | Your phone's geocoding service, usually Google | Finding addresses | Under that service's policy |
@@ -45,7 +47,8 @@ This policy explains what leaves your phone, where it goes and why, and what sta
 - Your places, routes, trips, plans and settings; cached forecasts and map tiles; offline downloads *(planned)*.
 - Your last known location, with its time and accuracy, so the Now screen can fall back to it, labeled with its age,
   and for widgets and notifications *(planned)*.
-- Keys and tokens *(planned)*, encrypted with a key that Android's keystore holds.
+- Your access code, which goes only to the helper, and keys and tokens *(planned)*: encrypted with a key that Android's
+  keystore holds.
 - A diagnostic log of which data services PaceFront called and when, how long each call took, error codes and
   request-budget use, and the type and time of any crash or "app not responding" error, with the app's version and
   where in the code it happened. It holds no names, keys, tokens, error messages or exact locations; any location in
@@ -68,6 +71,13 @@ On Android 13 and later, PaceFront asks for permission to notify you when you tu
 alerts and changes, it sends the locations of your saved places, your last known location and your plans to the
 weather services listed above, from your phone.
 
+## Access code
+
+PaceFront works without an access code, but then its map layers don't get updates. The person who shared PaceFront with
+you can send you a code, which you enter in Settings. It opens the files on the helper, and nothing else. Each phone has
+a code of its own, so that one can be revoked without the others; it holds nothing about you. You can replace or remove
+it in Settings at any time.
+
 ## Connected accounts and keys *(planned)*
 
 You can connect Ride with GPS and add a Garmin personal API key. Keys and tokens are stored encrypted on your phone.
@@ -78,7 +88,7 @@ they're refreshed. You can disconnect an account or remove a key at any time.
 
 When you share diagnostics from Settings, PaceFront shows you exactly what will be shared first: the diagnostic log
 described above, app and Android versions, a settings summary, and each data service's state and request use. They
-contain no route names, exact locations, keys or tokens. Nothing is sent automatically.
+contain no route names, exact locations, access codes, keys or tokens. Nothing is sent automatically.
 
 ## Installing PaceFront
 
@@ -97,8 +107,8 @@ PaceFront adds no analytics or crash-reporting code: crashes are noted only in t
 ## Children
 
 PaceFront isn't directed at children and asks no one for a name, email address or other contact details. Its helper
-uses IP addresses only to limit request rates, and install tokens *(planned)* only to protect its endpoints. The
-services above handle the locations they receive under their own policies.
+uses IP addresses only to limit request rates, and access codes and install tokens *(planned)* only to protect its files
+and endpoints. The services above handle the locations they receive under their own policies.
 
 ## Changes to this policy
 
