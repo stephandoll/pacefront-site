@@ -1,6 +1,6 @@
 # PaceFront privacy policy
 
-**Effective date:** December 21, 2026
+**Effective date:** December 26, 2026
 
 PaceFront is a weather and route-forecast app for cyclists and hikers. It has no accounts, no ads and no analytics.
 This policy explains what leaves your phone, where it goes and why, and what stays on your phone. Items marked
@@ -47,9 +47,9 @@ This policy explains what leaves your phone, where it goes and why, and what sta
   and for widgets and notifications *(planned)*.
 - Keys and tokens *(planned)*, encrypted with a key that Android's keystore holds.
 - A diagnostic log of which data services PaceFront called and when, how long each call took, error codes and
-  request-budget use, and *(planned)* the type of any crash or "app not responding" error and where in
-  PaceFront's code it happened. It holds no names, keys, tokens, error messages or exact locations; any location
-  in it is rounded to about 10 km.
+  request-budget use, and the type and time of any crash or "app not responding" error, with the app's version and
+  where in the code it happened. It holds no names, keys, tokens, error messages or exact locations; any location in
+  it is rounded to about 10 km.
 - Notifications and widgets *(planned)* are prepared on your phone; no PaceFront server keeps your places or plans.
 - There is no cloud backup: Android's backup is off for PaceFront. Export your data to keep a copy *(planned)*.
   Uninstalling PaceFront deletes everything it stored.
@@ -84,8 +84,7 @@ contain no route names, exact locations, keys or tokens. Nothing is sent automat
 
 PaceFront is shared as an app file (APK) by its developer, not through an app store, so no store collects
 install or crash statistics. When you install it, Android may check the app with Google, under Google's terms.
-PaceFront adds no analytics or crash-reporting code: crashes are noted only in the diagnostic log on your phone
-*(planned)*.
+PaceFront adds no analytics or crash-reporting code: crashes are noted only in the diagnostic log on your phone.
 
 ## Your choices
 
